@@ -1,0 +1,258 @@
+/* Paleta de Colores Norky's (Verde/Amarillo) */
+:root {
+    --color-norkys-principal: #046A38; /* Verde Oscuro */ 
+    --color-norkys-amarillo: #FFD700; /* Amarillo/Dorado para destaque */ 
+    --color-norkys-oscuro: #2C3E50; /* Color oscuro (simil negro/azul) */ 
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* --- Estilos del Header y Logo --- */
+header {
+    /* CORRECCIÓN: Fondo VERDE principal para el área del logo */
+    background-color: var(--color-norkys-principal); 
+    color: #fff;
+    padding: 0; 
+    text-align: center;
+}
+
+.logo-container {
+    text-align: center; 
+    padding: 10px 0;
+}
+
+.site-logo {
+    max-width: 250px; /* Tamaño de logo solicitado */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.hidden-seo-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* --- Estilos de la Navegación (Menú) --- */
+header nav {
+    /* Fondo claro para la barra de navegación para visibilidad */
+    background-color: #f8f8f8; 
+    padding: 10px 0; 
+    border-top: 1px solid #eee; 
+}
+
+header nav ul {
+    padding: 0;
+    list-style: none;
+    margin: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 1rem;
+}
+
+header nav ul li a {
+    /* CORRECCIÓN: Usamos el color principal (VERDE) para el texto de los enlaces */
+    color: var(--color-norkys-principal) !important; 
+    text-decoration: none;
+    font-weight: 600; 
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: var(--color-norkys-amarillo) !important; 
+}
+
+/* --- Estilos de Secciones Generales --- */
+section {
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Sección Principal HERO */
+#hero {
+    background-image: url('pollo_fondo.jpg'); 
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 5rem 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+#hero p {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+#hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: -1;
+}
+
+#hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px #000;
+}
+
+/* Botón CTA general (Amarillo) */
+.cta-button {
+    background-color: var(--color-norkys-amarillo); 
+    color: white !important; /* Texto blanco sobre amarillo para contraste */
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #F8C300; 
+}
+
+/* Estilo específico para el botón de WhatsApp (Verde) */
+.cta-whatsapp {
+    background-color: #25D366; /* Verde oficial de WhatsApp */
+    color: white !important;
+    border: 2px solid white;
+    transition: background-color 0.3s;
+}
+
+.cta-whatsapp:hover {
+    background-color: #128C7E; 
+}
+
+/* --- Estilos del Menú --- */
+#menu {
+    background-color: #fff;
+}
+
+.menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu-item {
+    width: 300px;
+    margin: 1.5rem;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    font-weight: bold;
+    color: var(--color-norkys-principal); /* PRECIO EN VERDE */
+    font-size: 1.3em;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Estilos para el plato "Destacado" */
+.menu-item.destacado {
+    border: 3px solid var(--color-norkys-principal); 
+    box-shadow: 0 0 15px rgba(4, 106, 56, 0.4);
+    position: relative;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.destacado-label {
+    position: absolute;
+    top: 10px;
+    right: -30px;
+    background-color: var(--color-norkys-principal); /* ETIQUETA EN VERDE */
+    color: white;
+    padding: 5px 35px;
+    font-weight: bold;
+    font-size: 0.8em;
+    transform: rotate(45deg);
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+
+
+/* Sección Redes Sociales */
+#redes {
+    background-color: var(--color-norkys-principal); /* FONDO EN VERDE */
+    color: white;
+}
+
+.social-links a {
+    display: inline-block;
+    background-color: var(--color-norkys-principal); /* CORRECCIÓN: Fondo de botones en VERDE */
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--color-norkys-amarillo);
+    color: var(--color-norkys-oscuro);
+}
+
+/* --- Estilos del Mapa y Footer --- */
+
+.map-container {
+    max-width: 800px; 
+    margin: 20px auto; 
+    width: 90%; 
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 400px; 
+}
+
+footer {
+    background-color: var(--color-norkys-oscuro);
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* --- ESTILOS DEL SUBTÍTULO DE MARCA --- */
+.brand-subtitle {
+    /* Color de texto: Usamos el amarillo de destaque para que resalte */
+    color: var(--color-norkys-amarillo); 
+    font-size: 1em; /* Un poco más pequeño que el texto normal */
+    font-weight: bold;
+    margin-top: -10px; /* Acercarlo al logo, compensando el margen inferior de la imagen */
+    margin-bottom: 5px; /* Espacio antes de la barra de navegación */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Sombra ligera para contraste */
+}
+
